@@ -1,0 +1,33 @@
+data/raw/
+__pycache__/
+.pytest_cache/
+.venv/
+backend/logs/
+.env
+*.sqlite3
+*.sqlite3-*
+frontend/node_modules/
+frontend/dist/
+
+# Local configuration and credentials
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+/.aws/
+/.codex/
+/rec_setting.txt
+
+# Local runtime data and generated dataset reports
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.log
+*.log.*
+/data/manifests/*
+!/data/manifests/.gitkeep
+/data/processed/reports/*
+!/data/processed/reports/.gitkeep
